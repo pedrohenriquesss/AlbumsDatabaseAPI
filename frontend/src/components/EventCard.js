@@ -13,7 +13,7 @@ function EventCard(props) {
           <strong>Ano:</strong> {props.ano_lancamento}<br />
           <strong>Preço:</strong> {props.preco_eur} €
         </Card.Text>
-        <Button href={"/event/" + props.id} variant="outline-primary">Open Event</Button>
+        <Button href={"/event/" + props._id} variant="outline-primary">Open Event</Button>
       </Card.Body>
     </Card>
   );
