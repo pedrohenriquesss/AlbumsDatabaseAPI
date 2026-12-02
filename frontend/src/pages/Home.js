@@ -9,9 +9,9 @@ export default function App() {
           <h1 className="display-4">Project, front-end application!</h1>
           <p className="lead">This document/sample presents the struture for the front-end practical work for the ADAD course evaluation.</p>
           <hr className="my-4" />
-          <p>Armazenamento de dados em ambientes distribuidos (ADAD) | Mestrado em Engenharia de Telecomunicações e Informática (METI)</p>
+          <p>Armazenamento de Dados em Ambientes Descentralizados (ADAD) | Mestrado em Engenharia de Telecomunicações e Informática (METI)</p>
           <p className="lead">
-            <a className="btn btn-primary btn-lg" href="/events" role="button">Events &rarr;</a>
+            <a className="btn btn-primary btn-lg" href="/events" role="button">Álbuns &rarr;</a>
             <a className="btn btn-primary btn-lg ms-1" href="/users" role="button">Users &rarr;</a>
           </p>
         </div>
