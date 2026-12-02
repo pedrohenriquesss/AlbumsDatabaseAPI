@@ -31,7 +31,7 @@ export default function App() {
 
   return (
     <div className="container pt-5 pb-5">
-        <h2>Events</h2>
+        <h2>Álbuns</h2>
         <CardGroup>
             <Row xs={1} md={2} className="d-flex justify-content-around">
             {events && events.map((event) => {
