@@ -13,7 +13,7 @@ function UserCard(props) {
                 </Card.Text>
 
                 <Button href={"/user/" + props._id} variant="outline-primary">
-                    Open User
+                    Abrir user
                 </Button>
             </Card.Body>
         </Card>
