@@ -57,7 +57,7 @@ export default function App() {
             variant="outline-primary"
             onClick={() => navigate("/events")}
           >
-            Back to Albums
+            Voltar aos álbuns
           </Button>
         </Card.Body>
       </Card>

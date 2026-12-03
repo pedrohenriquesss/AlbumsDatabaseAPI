@@ -4,8 +4,7 @@ function ReviewCard(props) {
   return (
     <Card className="h-100">
       <Card.Body>
-        <Card.Title>Disco {props.item_id}</Card.Title>
-
+        <Card.Title>{props.titulo}</Card.Title>
         <Card.Text>
           <strong>Nota:</strong> {props.nota} / 5<br />
           <strong>Comentário:</strong> {props.comentario}<br />
